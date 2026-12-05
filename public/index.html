@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>X OAuth 2.0 Login</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card" aria-live="polite">
+        <div class="brand">
+          <svg class="x-logo" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+            />
+          </svg>
+          <h1>X OAuth 2.0</h1>
+        </div>
+
+        <div id="error-banner" class="error-banner hidden" role="alert">
+          <span id="error-text"></span>
+          <button id="dismiss-error" type="button" class="dismiss-btn" aria-label="Dismiss error">
+            &times;
+          </button>
+        </div>
+
+        <div id="loading-view" class="view">
+          <p class="muted">Checking session...</p>
+        </div>
+
+        <div id="logged-out-view" class="view hidden">
+          <p class="subtitle">Sign in with your X account using OAuth 2.0 PKCE.</p>
+          <a href="/api/auth/login" class="btn btn-primary">
+            <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+              />
+            </svg>
+            Sign in with X
+          </a>
+        </div>
+
+        <div id="logged-in-view" class="view hidden">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            Logged in with X
+          </div>
+
+          <div class="profile">
+            <img id="user-avatar" class="avatar" alt="" />
+            <div class="profile-info">
+              <div id="user-name" class="user-name"></div>
+              <div id="user-handle" class="user-handle"></div>
+            </div>
+          </div>
+
+          <button id="logout-btn" type="button" class="btn btn-secondary">Log out</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

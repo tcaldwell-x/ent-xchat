@@ -1,0 +1,10 @@
+{
+  "name": "ent-xchat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal X OAuth 2.0 (PKCE) login demo ready to deploy on Vercel",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}
